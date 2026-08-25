@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chaurasiya Paan Bhandar — World Clock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>चौरसिया पान भंडार — World Clock</h1>
+
+    <section class="controls">
+      <label for="tz-select">Choose timezone:</label>
+      <select id="tz-select"></select>
+      <input id="custom-tz" placeholder="Enter IANA timezone (e.g. America/Los_Angeles)" />
+      <button id="add-btn">Add clock</button>
+      <button id="clear-btn" title="Remove all clocks">Clear all</button>
+    </section>
+
+    <section id="clocks" class="clocks"></section>
+
+    <footer>
+      <small>Times update every second. Add any IANA timezone (e.g. Asia/Kolkata).</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
